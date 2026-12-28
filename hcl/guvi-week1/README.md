@@ -8,10 +8,10 @@ Create a GitHub repository and record baseline results.
 ## Baseline results
 | Item | Result |
 |---|---|
-| Baseline assessment score | __ / 10 |
-| Date taken | ____ |
-| Exercises working | __ / 5 |
-| Topics to improve | ____ |
+| Baseline assessment score | 10 / 10 |
+| Date taken | 28/12/2026 |
+| Exercises working | 5 / 5 |
+| Topics to improve | nil |
 
 ## Files
 - `baseline_assessment.md`: my test and answers
